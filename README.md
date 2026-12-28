@@ -22,7 +22,8 @@ These tools  aim to aid study design and ultimately increase the utility of fNIR
 - Absorption-magnitude and within-subject variance estimation
 - Support for forward-model, GLM, visualization, and Slurm workflows
 
-Please visit https://ebulger.github.io/tools/roi-forward/ for an interactive tool that enables forward-model-based predictions of channel-level ΔHbO. Interactive power analysis tools following these methods are currently unavailable.
+### Demo and Notes
+Please visit https://ebulger.github.io/tools/roi-forward/ for an interactive tool that enables forward-model-based predictions of channel-level ΔHbO. Please note that this only predicts noise-free measurements for a single ROI (not a population of ROIs). The demo uses a sparse implementation of the forward model, which may be incorporated in this toolbox in the future for a more lightweight setup. Interactive power analysis tools following these methods are currently unavailable.
 
 ## Repository structure
 
